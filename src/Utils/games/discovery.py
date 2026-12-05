@@ -60,6 +60,7 @@ _NON_HANDLER_FILES = {
     "Owlcat/owlcat_base.py",
     "Prey/_prey_selftest.py",
     "RE_Engine_Invalidation/_pak_bridge_selftest.py",
+    "RE_Engine_Invalidation/_pak_conflicts_selftest.py",
     "RE_Engine_Invalidation/_pak_mods_deploy_selftest.py",
     "RE_Engine_Invalidation/_pak_mods_selftest.py",
     "RE_Engine_Invalidation/_pak_test_support.py",

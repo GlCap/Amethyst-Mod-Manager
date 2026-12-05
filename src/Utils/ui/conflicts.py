@@ -44,6 +44,13 @@ def _compute_snapshot_conflicts(
     data_prefix_lower = data_prefix.lower()
 
     def _display(file) -> str:
+        if file.provider_kind == "archive_member":
+            key = file.destination_key
+            if isinstance(key, (bytes, bytearray)):
+                key = bytes(key).decode("utf-8", "surrogateescape")
+            key = str(key or "")
+            if key.startswith("pak:") and key != (file.legacy_rel or ""):
+                return key
         legacy = (file.legacy_rel or file.source).replace("\\", "/")
         destination = file.destination.replace("\\", "/")
         if file.namespace == "root":
